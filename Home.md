@@ -1,11 +1,11 @@
 # 1 Pertinent information
 # Engineering Exploration Course Project
-## Team number 15
+## Team number 17
 ### Team members:
 1. Pradeep Chegur
 2. Naveen Doddamani
 3. Payal Niranjan
-4. Pratibha
+4. Pratibha Kurahatti
 
 ## Introduction
 The technology is growing very vast
